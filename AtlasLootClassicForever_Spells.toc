@@ -1,0 +1,11 @@
+## Author: Arroot
+## Interface: 16001
+## Title: |TInterface\AddOns\AtlasLootClassic\atlas_tga:16|t AtlasLoot Forever |cFF0099FF[Spells]|r
+## Notes: Boss ability panel for AtlasLoot Classic Forever.
+## Version: 0.2.0
+## Group: AtlasLootClassic
+## Dependencies: AtlasLootClassic
+
+Config.lua
+Data.lua
+Spells.lua
